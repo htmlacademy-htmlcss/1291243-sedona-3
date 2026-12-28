@@ -699,18 +699,101 @@ body {
 }
 
 .modal {
+  display: block;
   margin: auto;
   padding: 64px 70px;
   border: none;
   border-radius: 30px;
-  width: 717px;
-  height: 576px;
+  min-width: 717px;
+  min-height: 576px;
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
 }
 
 .modal::backdrop {
   background: rgba(255, 255, 255, 0.55);
 }
+
+.qty-adults {
+  display: flex;
+  width: 110px;
+  height: 48px;
+  border: none;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f2f2f2;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.qty-adults-label {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  font: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+.qty-adults_btn {
+  min-width: 40px;
+  min-height: 48px;
+  border: 0;
+  background: #f2f2f2;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 20px;
+  word-wrap: break-word;
+  color: #d6d0cd;
+  padding: 14px 10px;
+}
+
+.qty-adults_minus,
+.qty-adults_plus {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.qty-adults_btn:hover {
+  background: #e5e5e5;
+  color: #000000;
+}
+
+.qty-adults_btn:focus .qty-adults_minus,
+.qty-adults_btn:focus .qty-adults_plus {
+  border-radius: 4px;
+  box-shadow: 0 0 0 4px #82b3d3;
+  background: #e5e5e5;
+  color: #000000;
+}
+
+.qty-adults_input {
+  min-width: 31px;
+  height: 48px;
+  border: 0;
+  text-align: center;
+  padding: 14px 10px;
+  font: inherit;
+  font-weight: 700;
+  line-height: 20px;
+  background: #f2f2f2;
+  -moz-appearance: textfield;
+}
+
+.qty-adults_input::-webkit-outer-spin-button,
+.qty-adults_input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Disabled
+.qty-adults_input,
+.qty-adults_input:hover {
+  color: #a1a1a1;
+  background-color: #e5e5e5;
+  border-color: none;
+}
+*/
 
 .searching-hotels-form {
   display: grid;
@@ -765,7 +848,6 @@ body {
 }
 
 .pagination-more {
-  box-sizing: border-box;
   width: 60px;
   height: 60px;
   text-align: center;
@@ -863,10 +945,6 @@ body {
   flex-direction: row;
 }
 
-.subscription-form:focus-within {
-  border: 1px solid #83b3d3;
-}
-
 .field-main {
   font-family: "PT Sans", sans-serif;
   color: #616161;
@@ -877,9 +955,19 @@ body {
   text-transform: none;
   padding: 12px 20px;
   background-color: #f2f2f2;
-  border: none;
   width: 452px;
   border-radius: 4px 0 0 4px;
+  border: 2px solid #f2f2f2;
+}
+
+.field-main:hover {
+  border: 2px solid rgba(131, 179, 211, 0.5);
+  outline: none;
+}
+
+.field-main:focus {
+  border: 2px solid #83b3d3;
+  outline: none;
 }
 
 .fieldset_catalog-filter {
@@ -909,6 +997,8 @@ body {
 }
 
 .field-from {
+  margin: 0;
+  padding: 12px 20px;
   font-family: "PT Sans", sans-serif;
   color: #000000;
   font-size: 18px;
@@ -916,14 +1006,15 @@ body {
   line-height: 24px;
   text-align: left;
   text-transform: none;
-  padding: 12px 20px;
   background-color: #f2f2f2;
-  border: none;
   min-width: 100px;
   border-radius: 4px 0 0 4px;
+  border: 2px solid #f2f2f2;
 }
 
 .field-to {
+  margin: 0;
+  padding: 12px 20px;
   font-family: "PT Sans", sans-serif;
   color: #000000;
   font-size: 18px;
@@ -931,12 +1022,22 @@ body {
   line-height: 24px;
   text-align: left;
   text-transform: none;
-  padding: 12px 20px;
   background-color: #f2f2f2;
-  border: none;
-  margin: 0;
   min-width: 100px;
   border-radius: 0 4px 4px 0;
+  border: 2px solid #f2f2f2;
+}
+
+.field-from:hover,
+.field-to:hover {
+  border: 2px solid rgba(131, 179, 211, 0.5);
+  outline: none;
+}
+
+.field-from:focus,
+.field-to:focus {
+  border: 2px solid #83b3d3;
+  outline: none;
 }
 
 .button-filters-area {
@@ -1039,7 +1140,6 @@ body {
   height: 49px;
   padding: 10px 20px;
   border-radius: 4px;
-  border-color: #e5e5e5;
   border-width: 2px;
   -webkit-appearance: none;
   -moz-appearance: none;
@@ -1049,6 +1149,18 @@ body {
   background-position: right 20px center;
   cursor: pointer;
   margin-left: auto;
+  border: 2px solid rgba(131, 179, 211, 0.2);
+  background-color: #ffffff;
+}
+
+.select-control:hover {
+  border: 2px solid rgba(131, 179, 211, 0.4);
+  outline: none;
+}
+
+.select-control:focus {
+  border: 2px solid #83b3d3;
+  outline: none;
 }
 
 .sort-result-list {
@@ -1279,17 +1391,17 @@ body {
   background-color: #7db54f;
 }
 
-.add-to-favorites:hover {
+.added-to-favorites:hover {
   background-color: #6c9e42;
 }
 
-.add-to-favorites:focus {
+.added-to-favorites:focus {
   background-color: #6c9e42;
   box-shadow: inset 0 0 0 2px #e7e7e7;
   outline: none;
 }
 
-.add-to-favorites:active {
+.added-to-favorites:active {
   color: rgba(255, 255, 255, 0.5);
   background-color: #7db54f;
   box-shadow: none;
