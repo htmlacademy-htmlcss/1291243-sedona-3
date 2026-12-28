@@ -4,42 +4,45 @@
     <meta charset="utf-8">
     <title>HTML Academy: Седона. Городок в Аризоне</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
   </head>
   <body>
     <div class="container">
       <header class="navigation" data-test="header">
-        <nav class="nav">
           <a class="navigation-logo">
             <img class="logo-site" src="images/logo.svg" width="140" height="70" alt="Логотип гостиниц города «Седона»">
           </a>
-          <ul class="navigation-list">
-            <li class="navigation-item">
-              <a class="nav-list-link current-link" href="index.html" aria-current="page">Главная</a>
-            </li>
-            <li class="navigation-item">
-              <a class="nav-list-link" href="#">О Седоне</a>
-            </li>
-            <li class="navigation-item">
-              <a class="nav-list-link" href="catalog.html">Гостиницы</a>
-            </li>
-          </ul>
-          <ul class="navigation-user">
-            <li class="navigation-item">
-              <a class="navigation-link-user search-icon" href="#">
-                <span class="visually-hidden">Поиск</span>
-              </a>
-            </li>
-            <li class="navigation-item">
-              <a class="navigation-link-user favorite-icon" href="#">
-                <span class="visually-hidden">Отелей в избранном:</span>
-                <span class="favorite-number">12</span>
-              </a>
-            </li>
-            <li class="navigation-item">
-              <a class="navigation-link-user desired-text" href="#">Хочу сюда!</a>
-            </li>
-          </ul>
-        </nav>
+          <nav class="nav">
+            <ul class="navigation-list">
+              <li class="navigation-item">
+                <a class="nav-list-link current-link" href="index.html" aria-current="page">Главная</a>
+              </li>
+              <li class="navigation-item">
+                <a class="nav-list-link" href="#">О Седоне</a>
+              </li>
+              <li class="navigation-item">
+                <a class="nav-list-link" href="catalog.html">Гостиницы</a>
+              </li>
+            </ul>
+          </nav>
+          <nav class="nav-user">
+            <ul class="navigation-user">
+              <li class="navigation-item">
+                <a class="navigation-link-user search-icon" href="#">
+                  <span class="visually-hidden">Поиск</span>
+                </a>
+              </li>
+              <li class="navigation-item">
+                <a class="navigation-link-user favorite-icon" href="#">
+                  <span class="visually-hidden">Отелей в избранном:</span>
+                  <span class="favorite-number">12</span>
+                </a>
+              </li>
+              <li class="navigation-item">
+                <a class="navigation-link-user desired-text" href="#">Хочу сюда!</a>
+              </li>
+            </ul>
+          </nav>
       </header>
 
       <main class="main-container" data-test="main">
@@ -57,8 +60,7 @@
           <ul class="advantages-list">
             <li class="advantages-item pictures">
               <div class="advantages-text">
-                <span class="advantages-sep advantages-sep-color"></span>
-                <h3 class="advantages-title">Настоящий<br>городок</h3>
+                <h3 class="advantages-title">Настоящий городок</h3>
                 <p class="description">Седона — не аттракцион для туристов, там течёт своя жизнь</p>
               </div>
               <img class="advantages-img" src="images/photo-1.jpg" width="800" height="385" alt="Фото города Седона">
@@ -66,24 +68,21 @@
 
             <li class="advantages-item">
               <div class="advantages-text">
-                <span class="advantages-sep"></span>
-                <h3 class="advantages-title">Небольшая<br>площадь</h3>
+                <h3 class="advantages-title">Небольшая площадь</h3>
                 <p class="advantages-description advantages-description-color">Все достопримечательности находятся очень близко</p>
               </div>
             </li>
 
             <li class="advantages-item item-color">
               <div class="advantages-text">
-                <span class="advantages-sep"></span>
-                <h3 class="advantages-title">Красивая<br>дорога</h3>
+                <h3 class="advantages-title">Красивая дорога</h3>
                 <p class="advantages-description advantages-description-color">Ехать в Седону из Лас-Вегаса совсем не скучно!</p>
               </div>
             </li>
 
             <li class="advantages-item">
               <div class="advantages-text">
-                <span class="advantages-sep"></span>
-                <h3 class="advantages-title">Мало<br>туристов</h3>
+                <h3 class="advantages-title">Мало туристов</h3>
                 <p class="advantages-description advantages-description-color">Большинство едет в Гранд Каньон и толпится там</p>
               </div>
             </li>
@@ -91,8 +90,7 @@
             <li class="advantages-item pictures">
               <img class="advantages-image" src="images/photo-2.jpg" width="800" height="385" alt="Фото вида природы">
               <div class="advantages-text">
-                <span class="advantages-sep advantages-sep-color"></span>
-                <h3 class="advantages-title">Там есть<br>мост дьявола</h3>
+                <h3 class="advantages-title">Там есть мост дьявола</h3>
                 <p class="description">Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
               </div>
             </li>
@@ -107,19 +105,22 @@
         <div class="services">
           <ul class="services-list">
             <li class="services-item services-color">
-              <span class="services-icons services-home"></span>
-              <h3 class="services-header">Жильё</h3>
-              <p class="services-description">Рекомендуем пожить<br>в настоящем мотеле,<br>всё как в кино!</p>
+              <div class="services-box">
+                <h3 class="services-header services-home">Жильё</h3>
+                <p class="services-description">Рекомендуем пожить в настоящем мотеле, всё как в кино!</p>
+              </div>
             </li>
             <li class="services-item">
-              <span class="services-icons services-food"></span>
-              <h3 class="services-header">Еда</h3>
-              <p class="services-description">Всегда заказывайте<br>топовый фирменный бургер,<br> вы не разочаруетесь!</p>
+              <div class="services-box">
+                <h3 class="services-header services-food">Еда</h3>
+                <p class="services-description">Всегда заказывайте топовый фирменный бургер, вы не разочаруетесь!</p>
+              </div>
             </li>
             <li class="services-item services-color">
-              <span class="services-icons services-souvenir"></span>
-              <h3 class="services-header">Сувениры</h3>
-              <p class="services-description">Не только китайского,<br>но и настоящего местного производства!</p>
+              <div class="services-box">
+                <h3 class="services-header services-souvenir">Сувениры</h3>
+                <p class="services-description">Не только китайского, но и настоящего местного производства!</p>
+              </div>
             </li>
           </ul>
         </div>
@@ -160,29 +161,32 @@
           <h2 class="visually-hidden">Социальные сети: следуйте за нами</h2>
           <uL class="social-list">
             <li class="social-item">
-              <a class="social-button-vk" href="https://vk.com/htmlacademy" target="_blank"
+              <a class="social-link social-button-vk" href="https://vk.com/htmlacademy" target="_blank"
               title="Группа вконтакте htmlacademy">
                 <span class="visually-hidden">Ссылка для перехода в группу Vkontakte</span>
               </a>
             </li>
 
             <li class="social-item">
-              <a class="social-button-tme" href="https://t.me/htmlacademy" target="_blank" title="Телеграм канал htmlacademy">
+              <a class="social-link social-button-tme" href="https://t.me/htmlacademy" target="_blank" title="Телеграм канал htmlacademy">
                 <span class="visually-hidden">Ссылка для перехода в канал Telegram</span>
               </a>
             </li>
 
             <li class="social-item">
-              <a class="social-button-youtube" href="https://www.youtube.com/user/htmlacademyru" target="_blank"
+              <a class="social-link social-button-youtube" href="https://www.youtube.com/user/htmlacademyru" target="_blank"
               title="Ютуб канал htmlacademy">
                 <span class="visually-hidden">Ссылка для перехода в канал Youtube</span>
               </a>
             </li>
           </uL>
 
-          <a class="footer-number" href="tel:88128121212">+7 (812) 812-12-12</a>
+          <a class="footer-number" href="tel:88128121212">+7 (812) 812-12-12
+            <span class="visually-hidden">номер телефона: 88128121212</span>
+          </a>
 
           <a class="htmlacademy-link" href="https://htmlacademy.ru/">
+            <svg class="htmlacademy-link-svg" xmlns="http://www.w3.org/2000/svg" width="115" height="33" viewBox="0 0 115 33" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 12.9v2.6h2.5v-2.6zM11.6 4.5Q9.2 4.6 8 6.2h-.1V0h-2v15.5h2v-5.3c0-2.1 1.3-3.6 3.3-3.6 1.8 0 2.9 1.4 2.9 3.2v5.7h2V9.4c.1-3-1.8-4.9-4.5-4.9M26.6 4.8h-4.8V1.1h-2v3.8h-1.9v2h1.9v6q0 2.6 2.7 2.7h4.1v-2h-3.7q-1 0-1.1-1.1V6.8h4.8zM41.1 4.6q-2.5 0-3.5 2.1h-.1a4 4 0 0 0-3.4-2.1Q32 4.8 31 6.4h-.1V4.8H29v10.6h2V10c0-2 1-3.5 2.6-3.5q2.3.1 2.4 2.6v6.3h2V9.8c0-2.4 1.4-3.3 2.6-3.3q2.3.1 2.4 2.6v6.3h2V8.9c.1-2.5-1.4-4.3-3.9-4.3M47.8 12.7q0 2.6 2.8 2.7h2v-2h-1.7q-1 0-1.1-1.1V0h-2zM28.9 19.7a5 5 0 0 0-3.9-1.8c-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6q2.7-.1 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4a3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6s3.6 1.6 3.6 3.6c0 1.9-1.4 3.6-3.6 3.6M44.2 22c-.5-2.4-2.6-4.1-5.4-4.1a5.4 5.4 0 0 0-5.6 5.6c0 3.1 2.2 5.6 5.6 5.6 2.8 0 4.9-1.8 5.4-4.2h-2.1a3.4 3.4 0 0 1-3.3 2.3 3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6q2.5.2 3.3 2.2h2.1zM55.1 19.7a5 5 0 0 0-3.9-1.8c-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6q2.7-.1 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4a3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6s3.6 1.6 3.6 3.6c0 1.9-1.5 3.6-3.6 3.6M68.7 19.8a5 5 0 0 0-3.9-1.9c-3.1 0-5.4 2.3-5.4 5.6s2.2 5.6 5.4 5.6q2.6-.1 3.8-1.8h.1v1.5h2V13.4h-2zm-3.6 7.3a3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6s3.6 1.6 3.6 3.6c-.1 2-1.5 3.6-3.6 3.6M78.3 17.9a5.4 5.4 0 0 0-5.5 5.6c0 3 2.1 5.6 5.5 5.6 2.5 0 4.5-1.3 5.2-3.6h-2.1q-.8 1.6-3 1.6c-1.9 0-3.3-1.3-3.4-2.9h8.8c.2-3.6-2-6.3-5.5-6.3m0 1.9q2.7.1 3.3 2.6h-6.5a3 3 0 0 1 3.2-2.6M98.2 17.9a4 4 0 0 0-3.6 2h-.1q-1-1.9-3.4-2-2.2 0-3.1 1.8v-1.5h-1.9v10.6h2v-5.4q.1-3.2 2.6-3.5 2.3.1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3q2.3.1 2.4 2.6v6.3h2v-6.5c.1-2.6-1.4-4.4-3.9-4.4M109.4 27l-3.6-8.9h-2.2l4.8 11.6q-.3 1.3-1.7 1.2h-2.5v2h2.5q2.6 0 3.5-2.6l4.7-12.2h-2.1z"/></svg>
             <span class="visually-hidden">Переход на сайт HTML Academy</span>
           </a>
         </section>

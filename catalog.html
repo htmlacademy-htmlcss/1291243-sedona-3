@@ -4,14 +4,15 @@
     <meta charset="utf-8">
     <title>HTML Academy: Каталог гостиниц в городке Седона</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" href="favicon.ico" sizes="32x32">
   </head>
   <body>
     <div class="container">
-      <header class="navigation" data-test="header">
-        <nav class="nav">
+        <header class="navigation" data-test="header">
           <a class="navigation-logo">
             <img class="logo-site" src="images/logo.svg" width="140" height="70" alt="Логотип гостиниц города «Седона»">
           </a>
+        <nav class="nav">
           <ul class="navigation-list">
             <li class="navigation-item">
               <a class="nav-list-link current-link" href="index.html" aria-current="page">Главная</a>
@@ -23,6 +24,8 @@
               <a class="nav-list-link" href="catalog.html">Гостиницы</a>
             </li>
           </ul>
+        </nav>
+        <nav class="nav-user">
           <ul class="navigation-user">
             <li class="navigation-item">
               <a class="navigation-link-user search-icon" href="#">
@@ -47,14 +50,13 @@
           <header class="inner-header">
             <h1 class="inner-header-title">Гостиницы Седоны</h1>
             <ul class="breadcrumbs">
-              <li class="breadcrumbs-list">
-                <a class="breadcrumbs-item breadcrumbs-home" href="index.html">
+              <li class="breadcrumbs-item">
+                <a class="breadcrumbs-list breadcrumbs-home" href="index.html">
                   <span class="visually-hidden">Главная</span>
                 </a>
               </li>
-              <li class="breadcrumbs-list arrow-icon"></li>
               <li class="breadcrumbs-item">
-                <a class="breadcrumbs-item breadcrumbs-item-current" href="#">Гостиницы</a>
+                <a class="breadcrumbs-list breadcrumbs-item-current" href="#">Гостиницы</a>
               </li>
             </ul>
           </header>
@@ -129,9 +131,9 @@
 
         <section class="search-result">
           <section class="search">
-            <p class="catalog-filter-result">Найдено гостиниц:
+            <h3 class="catalog-filter-result">Найдено гостиниц:
               <span class="catalog-filter-result">38</span>
-            </p>
+            </h3>
 
             <select class="select-control" aria-label="Сортировка">
               <option value="cheap">Сначала дешёвые</option>
@@ -140,18 +142,18 @@
             </select>
 
             <ul class="sort-result-list">
-              <li class="sort-item sort-current">
-                <a class="sort-table" href="catalog.html?view=tile">
+              <li class="sort-item">
+                <a class="sort-link sort-table sort-current" href="catalog.html?view=tile">
                   <span class="visually-hidden">Показать таблицей</span>
                 </a>
               </li>
               <li class="sort-item">
-                <a class="sort-card" href="catalog.html?view=card">
+                <a class="sort-link sort-card" href="catalog.html?view=card">
                   <span class="visually-hidden">Показать по одной карточке</span>
                 </a>
               </li>
               <li class="sort-item">
-                <a class="sort-list" href="catalog.html?view=list">
+                <a class="sort-link sort-list" href="catalog.html?view=list">
                   <span class="visually-hidden">Показать списком</span>
                 </a>
               </li>
@@ -167,9 +169,11 @@
               <a class="product-link-details" href="#">Подробнее</a>
               <button class="add-to-favorites" type="button">В избранное</button>
               <p class="catalog-hotel-stars four-stars">
-                <span class="visually-hidden">4 звезды</span>
+                <span class="visually-hidden">уровень оценки отеля: 4 звезды</span>
               </p>
-              <p class="catalog-hotel-raiting">Рейтинг: 8,5</p>
+              <p class="catalog-hotel-raiting">Рейтинг: 8,5
+                <span class="visually-hidden">рейтинг отеля: 8,5</span>
+              </p>
             </li>
 
             <li class="product-item">
@@ -178,11 +182,13 @@
               <span class="type">Гостиница</span>
               <p class="product-price">От 5000 ₽</p>
               <a class="product-link-details" href="#">Подробнее</a>
-              <button class="add-to-favorites" type="button">В избранное</button>
+              <button class="add-to-favorites added-to-favorites" type="button">В избранном</button>
               <p class="catalog-hotel-stars four-stars">
-                <span class="visually-hidden">4 звезды</span>
+                <span class="visually-hidden">уровень оценки отеля: 4 звезды</span>
               </p>
-              <p class="catalog-hotel-raiting">Рейтинг: 9,2</p>
+              <p class="catalog-hotel-raiting">Рейтинг: 9,2
+                <span class="visually-hidden">рейтинг отеля: 9,2</span>
+              </p>
             </li>
 
             <li class="product-item">
@@ -193,9 +199,11 @@
               <a class="product-link-details" href="#">Подробнее</a>
               <button class="add-to-favorites" type="button">В избранное</button>
               <p class="catalog-hotel-stars three-stars">
-                <span class="visually-hidden">3 звезды</span>
+                <span class="visually-hidden">уровень оценки отеля: 3 звезды</span>
               </p>
-              <p class="catalog-hotel-raiting">Рейтинг: 6,9</p>
+              <p class="catalog-hotel-raiting">Рейтинг: 6,9
+                <span class="visually-hidden">рейтинг отеля: 6,9</span>
+              </p>
             </li>
 
             <li class="product-item">
@@ -206,9 +214,11 @@
               <a class="product-link-details" href="#">Подробнее</a>
               <button class="add-to-favorites" type="button">В избранное</button>
               <p class="catalog-hotel-stars two-stars">
-                <span class="visually-hidden">2 звезды</span>
+                <span class="visually-hidden">уровень оценки отеля: 2 звезды</span>
               </p>
-              <p class="catalog-hotel-raiting">Рейтинг: 5,0</p>
+              <p class="catalog-hotel-raiting">Рейтинг: 5,0
+                <span class="visually-hidden">рейтинг отеля: 5,0</span>
+              </p>
             </li>
           </ul>
 
@@ -250,19 +260,21 @@
           <h2 class="visually-hidden">Социальные сети: следуйте за нами</h2>
           <uL class="social-list">
             <li class="social-item">
-              <a class="social-button-vk" href="https://vk.com/htmlacademy" target="_blank" title="Группа вконтакте htmlacademy">
+              <a class="social-link social-button-vk" href="https://vk.com/htmlacademy" target="_blank"
+              title="Группа вконтакте htmlacademy">
                 <span class="visually-hidden">Ссылка для перехода в группу Vkontakte</span>
               </a>
             </li>
 
             <li class="social-item">
-              <a class="social-button-tme" href="https://t.me/htmlacademy" target="_blank" title="Телеграм канал htmlacademy">
+              <a class="social-link social-button-tme" href="https://t.me/htmlacademy" target="_blank" title="Телеграм канал htmlacademy">
                 <span class="visually-hidden">Ссылка для перехода в канал Telegram</span>
               </a>
             </li>
 
             <li class="social-item">
-              <a class="social-button-youtube" href="https://www.youtube.com/user/htmlacademyru" target="_blank" title="Ютуб канал htmlacademy">
+              <a class="social-link social-button-youtube" href="https://www.youtube.com/user/htmlacademyru" target="_blank"
+              title="Ютуб канал htmlacademy">
                 <span class="visually-hidden">Ссылка для перехода в канал Youtube</span>
               </a>
             </li>
@@ -271,6 +283,7 @@
           <a class="footer-number" href="tel:88128121212">+7 (812) 812-12-12</a>
 
           <a class="htmlacademy-link" href="https://htmlacademy.ru/">
+            <svg class="htmlacademy-link-svg" xmlns="http://www.w3.org/2000/svg" width="115" height="33" viewBox="0 0 115 33" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M0 12.9v2.6h2.5v-2.6zM11.6 4.5Q9.2 4.6 8 6.2h-.1V0h-2v15.5h2v-5.3c0-2.1 1.3-3.6 3.3-3.6 1.8 0 2.9 1.4 2.9 3.2v5.7h2V9.4c.1-3-1.8-4.9-4.5-4.9M26.6 4.8h-4.8V1.1h-2v3.8h-1.9v2h1.9v6q0 2.6 2.7 2.7h4.1v-2h-3.7q-1 0-1.1-1.1V6.8h4.8zM41.1 4.6q-2.5 0-3.5 2.1h-.1a4 4 0 0 0-3.4-2.1Q32 4.8 31 6.4h-.1V4.8H29v10.6h2V10c0-2 1-3.5 2.6-3.5q2.3.1 2.4 2.6v6.3h2V9.8c0-2.4 1.4-3.3 2.6-3.3q2.3.1 2.4 2.6v6.3h2V8.9c.1-2.5-1.4-4.3-3.9-4.3M47.8 12.7q0 2.6 2.8 2.7h2v-2h-1.7q-1 0-1.1-1.1V0h-2zM28.9 19.7a5 5 0 0 0-3.9-1.8c-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6q2.7-.1 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4a3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6s3.6 1.6 3.6 3.6c0 1.9-1.4 3.6-3.6 3.6M44.2 22c-.5-2.4-2.6-4.1-5.4-4.1a5.4 5.4 0 0 0-5.6 5.6c0 3.1 2.2 5.6 5.6 5.6 2.8 0 4.9-1.8 5.4-4.2h-2.1a3.4 3.4 0 0 1-3.3 2.3 3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6q2.5.2 3.3 2.2h2.1zM55.1 19.7a5 5 0 0 0-3.9-1.8c-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6q2.7-.1 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4a3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6s3.6 1.6 3.6 3.6c0 1.9-1.5 3.6-3.6 3.6M68.7 19.8a5 5 0 0 0-3.9-1.9c-3.1 0-5.4 2.3-5.4 5.6s2.2 5.6 5.4 5.6q2.6-.1 3.8-1.8h.1v1.5h2V13.4h-2zm-3.6 7.3a3.5 3.5 0 0 1-3.6-3.6c0-2 1.4-3.6 3.6-3.6s3.6 1.6 3.6 3.6c-.1 2-1.5 3.6-3.6 3.6M78.3 17.9a5.4 5.4 0 0 0-5.5 5.6c0 3 2.1 5.6 5.5 5.6 2.5 0 4.5-1.3 5.2-3.6h-2.1q-.8 1.6-3 1.6c-1.9 0-3.3-1.3-3.4-2.9h8.8c.2-3.6-2-6.3-5.5-6.3m0 1.9q2.7.1 3.3 2.6h-6.5a3 3 0 0 1 3.2-2.6M98.2 17.9a4 4 0 0 0-3.6 2h-.1q-1-1.9-3.4-2-2.2 0-3.1 1.8v-1.5h-1.9v10.6h2v-5.4q.1-3.2 2.6-3.5 2.3.1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3q2.3.1 2.4 2.6v6.3h2v-6.5c.1-2.6-1.4-4.4-3.9-4.4M109.4 27l-3.6-8.9h-2.2l4.8 11.6q-.3 1.3-1.7 1.2h-2.5v2h2.5q2.6 0 3.5-2.6l4.7-12.2h-2.1z"/></svg>
             <span class="visually-hidden">Переход на сайт HTML Academy</span>
           </a>
         </section>
