@@ -9,7 +9,7 @@
   <body>
     <div class="container">
       <header class="navigation" data-test="header">
-          <a class="navigation-logo">
+          <a class="navigation-logo" href="#" aria-current="page">
             <img class="logo-site" src="images/logo.svg" width="140" height="70" alt="Логотип гостиниц города «Седона»">
           </a>
           <nav class="nav">
@@ -129,31 +129,6 @@
           <h2 class="booking-title">Заинтересовались?</h2>
           <p class="booking-description">Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне</p>
           <button class="button-search" type="button" popovertarget="lead-form">Поиск гостиницы в Седоне</button>
-          <div id="lead-form" popover class="modal">
-            <p class="header-lead-form">Поиск гостиницы в Седоне</p>
-            <form action="/submit" method="post" class="searching-hotels-form">
-              <div class="field-group search-arrival-date">
-                <label class="form-label" for="arrival-date">Дата Заезда:</label>
-                <input type="text" id="arrival-date" name="arrival-date" placeholder="27 апреля 2020">
-              </div>
-              <div class="field-group search-departure-date">
-                <label class="form-label" for="departure-date">Дата Заезда:</label>
-                <input type="text" id="departure-date" name="departure-date" placeholder="1 сентября 2021">
-              </div>
-              <div class="qty-adults">
-                <label class="qty-adults-label" for="qty-adults_input">Взрослые:</label>
-                <button type="button" class="qty-adults_btn qty-adults_minus" aria-label="Уменьшить">
-                  <span class="qty-adults_minus">−</span>
-                </button>
-                <input type="number" id="qty-adults_input" name="qty-adults_input" value="2" min="1" max="100000" step="1" placeholder="2">
-                <button type="button" class="qty-adults_btn qty-adults_plus" aria-label="Увеличить">
-                  <span class="qty-adults_plus">+</span>
-                </button>
-              </div>
-              <button type="submit">Отправить</button>
-            </form>
-            <button type="button" popovertarget="lead-form" popovertargetaction="hide" aria-label="Закрыть">×</button>
-          </div>
         </section>
 
         <section class="subscription-main" data-test="subscribe">
@@ -174,12 +149,14 @@
             <li class="social-item">
               <a class="social-link social-button-vk" href="https://vk.com/htmlacademy" target="_blank"
               title="Группа вконтакте htmlacademy">
+                <svg class="social-button-vk-svg" xmlns="http://www.w3.org/2000/svg" width="24" height="14" viewBox="0 0 24 14" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M23.5 1q.3-1-.8-1H20q-1 0-1.1.7S17.6 4 15.7 6q-1 .8-1.3.8T14 6V.9q0-.9-.7-.9H9.2q-.7 0-.7.6c0 .6 1 .8 1 2.5V7q0 1.1-.5 1c-.9 0-3-3.2-4.3-6.9q-.2-1-1.2-1H1q-1 0-.9.7c0 .7.9 4.1 4.1 8.6 2.2 3 5.3 4.7 8 4.7 1.7 0 2-.4 2-1v-2.3q-.1-1 .6-.9c.4 0 1 .2 2.6 1.7 1.8 1.7 2.1 2.5 3.1 2.5H23q1.3 0 1-1.1-.5-1.1-2.3-3L20 8q-.5-.6 0-1.1s3.2-4.4 3.5-6"/></svg>
                 <span class="visually-hidden">Ссылка для перехода в группу Vkontakte</span>
               </a>
             </li>
 
             <li class="social-item">
               <a class="social-link social-button-tme" href="https://t.me/htmlacademy" target="_blank" title="Телеграм канал htmlacademy">
+                <svg class="social-button-tme-svg" xmlns="http://www.w3.org/2000/svg" width="18" height="16" viewBox="0 0 18 16" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M16.8.1.8 6.2Q-.6 7 .6 7.6l4.1 1.2 9.5-6q1-.2.5.2l-7.6 7-.3 4.2q.5 0 .8-.4l2-2 4.1 3q1.2.8 1.5-.6L18 1.4c.3-1.1-.4-1.6-1.1-1.3"/></svg>
                 <span class="visually-hidden">Ссылка для перехода в канал Telegram</span>
               </a>
             </li>
@@ -187,6 +164,7 @@
             <li class="social-item">
               <a class="social-link social-button-youtube" href="https://www.youtube.com/user/htmlacademyru" target="_blank"
               title="Ютуб канал htmlacademy">
+                <svg class="social-button-youtube-svg" xmlns="http://www.w3.org/2000/svg" width="22" height="17" viewBox="0 0 22 17" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.6 0H3.2C1.3 0 0 1.6 0 3.4v10c0 2 1.3 3.6 3.2 3.6h15.6c1.7 0 3.2-1.6 3.2-3.4V3.4C21.8 1.6 20.5 0 18.6 0m-11 12.5v-8l7.4 4z"/></svg>
                 <span class="visually-hidden">Ссылка для перехода в канал Youtube</span>
               </a>
             </li>
@@ -203,5 +181,64 @@
         </section>
       </footer>
     </div>
+
+    <div class="popover-searching-hotel popup-close">
+      <div class="popover-block">
+        <h3 class="header-lead-form">Поиск гостиницы в Седоне</h3>
+        <form class="searching-hotels-form" action="https://echo.htmlacademy.ru/" method="post">
+          <div class="field-group">
+            <label for="arrival-date">Дата Заезда:</label>
+            <input class="input-date" type="text" id="arrival-date" name="arrival-date" value="27 апреля 2020" placeholder="Укажите дату" aria-describedby="arrival-date-message" required>
+            <p class="input-date-message input-date-message-error" id="arrival-date-message">Мы не можем отправить вас в прошлое.</p>
+          </div>
+
+          <div class="field-group">
+            <label for="departure-date">Дата Выезда:</label>
+            <input class="input-date" type="text" id="departure-date" name="departure-date" value="1 сентября 2023" placeholder="Укажите дату" aria-describedby="departure-date-message" required>
+            <p class="input-date-message" id="departure-date-message">На эти даты есть свободные номера. Пока есть.</p>
+          </div>
+
+          <div class="qty-adults">
+            <label class="qty-adults-label" for="qty-adults_input">Взрослые:</label>
+            <div class="tooltip">
+              <button class="tooltip-toggle" type="button" aria-describedby="children-tooltip">
+                <span class="visually-hidden">Информация о размещении детей</span>
+              </button>
+              <p class="tooltip-text" role="tooltip" id="children-tooltip">Укажите количество детей, которые будут с вами, возраст которых от 6 до 18 лет. Дети до 6 лет размещаются бесплатно.</p>
+            </div>
+
+            <div class="guest-counter">
+              <button class="qty-adults_btn qty-adults_minus" type="button" aria-label="Уменьшить">
+                <span class="visually-hidden">Сократить количество</span>
+              </button>
+              <input class="field-guest" type="number" id="qty-adults_input" name="qty-adults_input" value="2">
+              <button class="qty-adults_btn qty-adults_plus" type="button" aria-label="Увеличить">
+                <span class="visually-hidden">Приумножить количество</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="qty-adults">
+            <label class="qty-adults-label" for="qty-adults_input">Дети:</label>
+            <div class="guest-counter">
+              <button class="qty-adults_btn qty-adults_minus" type="button" aria-label="Уменьшить">
+                <span class="visually-hidden">Сократить количество</span>
+              </button>
+              <input class="field-guest" type="number" id="qty-adults_input" name="qty-adults_input" value="2">
+              <button class="qty-adults_btn qty-adults_plus" type="button" aria-label="Увеличить">
+                <span class="visually-hidden">Приумножить количество</span>
+              </button>
+            </div>
+          </div>
+
+          <button class="button-search_popup" type="submit">Найти</button>
+          <button class="close_popup" type="button" aria-label="Закрыть">
+            <span class="visually-hidden">Закрыть окно</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+
   </body>
 </html>
